@@ -102,8 +102,8 @@ items:
     file: content/en/pages/degrowth/myth-and-misconceptions/_index.html
   - title: Degrowth Policies
     slug: degrowth-policies
-    target: "/degrowth/policies/"
-    kind: page
+    target: https://policies.degrowth.network/
+    kind: url
     new_tab: false
     children: []
     descendants_targets: []
@@ -144,9 +144,9 @@ items:
   - "/degrowth/glossary/"
   - "/degrowth/how-do-we-pay-for-degrowth/"
   - "/degrowth/myth-and-misconceptions/"
-  - "/degrowth/policies/"
   - "/degrowth/values-principles/"
   - "/degrowth/what-is-degrowth/"
+  - https://policies.degrowth.network/
   path: "/pages/degrowth"
   file: content/en/pages/degrowth/_index.html
 - title: Guides
